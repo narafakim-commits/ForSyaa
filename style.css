@@ -1,0 +1,678 @@
+/* =========================
+   RESET & GLOBAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+html,
+body{
+
+    width:100%;
+    height:100%;
+
+    overflow:hidden;
+
+    font-family:
+    "Poppins",
+    "Segoe UI",
+    sans-serif;
+
+}
+
+
+
+body{
+
+    background:#fff0f5;
+
+    color:#555;
+
+}
+
+
+
+/* =========================
+   SCENE SYSTEM
+========================= */
+
+
+.scene{
+
+    width:100%;
+    height:100vh;
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+.scene.active{
+
+    display:flex;
+
+}
+
+
+
+
+
+/* =========================
+   SCENE 1
+   FLOWER INTRO
+========================= */
+
+
+.flower-scene{
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #ffe5ec,
+        #fff
+    );
+
+    overflow:hidden;
+
+}
+
+
+
+.flower-container{
+
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    overflow:hidden;
+
+}
+
+
+
+.intro-content{
+
+    position:relative;
+
+    z-index:10;
+
+    text-align:center;
+
+}
+
+
+
+.intro-content h1{
+
+    font-size:clamp(30px,5vw,50px);
+
+    color:#d63384;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.intro-content p{
+
+    font-size:18px;
+
+    color:#777;
+
+    margin-bottom:35px;
+
+}
+
+
+
+
+/* BUTTON */
+
+
+button{
+
+    border:none;
+
+    padding:
+
+    15px 35px;
+
+
+    border-radius:50px;
+
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #ff4d88,
+        #ff85a1
+    );
+
+
+    color:white;
+
+
+    font-size:18px;
+
+
+    cursor:pointer;
+
+
+    box-shadow:
+
+    0 15px 30px
+    rgba(255,77,136,.35);
+
+}
+
+
+
+
+
+
+/* =========================
+   SCENE 2
+   FOCUS FLOWER
+========================= */
+
+
+.focus-scene{
+
+    background:
+
+    radial-gradient(
+        circle,
+        #ffe5ec,
+        #fff
+    );
+
+}
+
+
+
+.main-flower{
+
+    font-size:150px;
+
+}
+
+
+
+
+
+/* =========================
+   SCENE 3
+   ENVELOPE
+========================= */
+
+
+.envelope-scene{
+
+    flex-direction:column;
+
+    background:
+
+    linear-gradient(
+        #fff0f5,
+        #ffd6e8
+    );
+
+}
+
+
+
+.envelope{
+
+
+    width:250px;
+
+    height:170px;
+
+
+    background:#ffb3c6;
+
+
+    position:relative;
+
+
+    border-radius:15px;
+
+
+    cursor:pointer;
+
+
+    box-shadow:
+
+    0 20px 40px
+    rgba(0,0,0,.15);
+
+
+}
+
+
+
+
+.flap{
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+
+    background:#ff85a1;
+
+
+    clip-path:
+
+    polygon(
+    0 0,
+    100% 0,
+    50% 55%
+    );
+
+
+}
+
+
+
+.letter-preview{
+
+
+    position:absolute;
+
+    bottom:25px;
+
+    width:100%;
+
+    text-align:center;
+
+
+    font-size:50px;
+
+}
+
+
+
+.envelope-scene p{
+
+    margin-top:30px;
+
+    color:#d63384;
+
+    font-size:20px;
+
+}
+
+
+
+
+
+/* =========================
+   SCENE 4
+   LETTER
+========================= */
+
+
+
+.letter-scene{
+
+
+    background:
+
+    linear-gradient(
+        #ffe5ec,
+        #fff
+    );
+
+
+}
+
+
+
+.paper{
+
+
+    width:
+
+    min(85%,500px);
+
+
+    max-height:80vh;
+
+    min-height:500px;
+
+
+    background:#fff;
+
+
+    padding:40px;
+
+
+    border-radius:20px;
+
+
+    box-shadow:
+
+    0 20px 60px
+    rgba(255,105,150,.25);
+
+    overflow-y:auto;
+
+
+}
+
+
+
+.paper h2{
+
+    text-align:center;
+
+    color:#ff4d88;
+
+    margin-bottom:30px;
+
+}
+
+
+
+
+.message{
+
+
+    font-size:18px;
+
+    line-height:2;
+
+    color:#555;
+
+    white-space:pre-wrap;
+
+}
+
+
+
+.cursor{
+
+    color:#ff4d88;
+
+}
+
+.hidden{
+    display:none;
+}
+
+.romance-scene{
+
+    background:
+
+    radial-gradient(
+        circle at top,
+        #fff0f5,
+        #ffe5ec,
+        #ffd6e8
+    );
+
+    overflow:hidden;
+
+}
+
+.romance-stage{
+
+    width:min(95%,1000px);
+    height:85vh;
+    position:relative;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.romance-layer{
+
+    width:100%;
+    height:100%;
+    position:relative;
+    border-radius:30px;
+    background:rgba(255,255,255,.92);
+    box-shadow:0 30px 80px rgba(214,51,132,.12);
+    overflow:hidden;
+}
+
+#romanceVideo{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:1;
+}
+
+.romance-scroll,
+.romance-photos{
+    z-index:2;
+}
+
+.romance-scroll{
+
+    position:absolute;
+    inset:0;
+    padding:40px 30px;
+    display:grid;
+    gap:24px;
+    align-content:start;
+    overflow:hidden;
+    animation:romanceScroll 60s linear infinite;
+}
+
+.romance-message{
+
+    padding:18px 24px;
+    max-width:420px;
+    background:rgba(255,255,255,.95);
+    color:#444;
+    border-radius:24px;
+    border:1px solid rgba(255,77,136,.2);
+    box-shadow:0 20px 40px rgba(255,77,136,.08);
+    font-size:18px;
+    line-height:1.8;
+}
+
+.romance-photos{
+
+    position:absolute;
+    inset:0;
+    pointer-events:none;
+}
+
+.romance-photo{
+
+    position:absolute;
+    width:110px;
+    height:110px;
+    border-radius:20px;
+    background:rgba(255,77,136,.14);
+    border:2px solid rgba(255,255,255,.8);
+    backdrop-filter:blur(5px);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:26px;
+    color:#d63384;
+    box-shadow:0 20px 50px rgba(214,51,132,.12);
+}
+
+.romance-footer{
+
+    position:absolute;
+    bottom:28px;
+    width:100%;
+    text-align:center;
+    z-index:2;
+}
+
+.romance-footer p{
+
+    margin-bottom:16px;
+    color:#a42a5a;
+    font-size:18px;
+}
+
+.next-btn{
+
+    border:none;
+    padding:14px 28px;
+    border-radius:30px;
+    background:linear-gradient(135deg,#ff4d88,#ff85a1);
+    color:#fff;
+    cursor:pointer;
+    font-size:16px;
+    transition:transform .25s ease,opacity .25s ease;
+}
+
+.next-btn:hover{
+    transform:scale(1.03);
+}
+
+.click-heart{
+    position:absolute;
+    pointer-events:none;
+    font-size:28px;
+    opacity:1;
+    transform:translate(-50%,-50%) scale(1);
+    animation:heartPop 1s ease forwards;
+}
+
+@keyframes romanceScroll{
+    0%{transform:translateY(100%);}
+    100%{transform:translateY(-120%);}
+}
+
+@keyframes heartPop{
+    0%{opacity:1; transform:translate(-50%,-50%) scale(1);}
+    100%{opacity:0; transform:translate(-50%,-120%) scale(1.7);}
+}
+
+
+
+
+
+
+
+/* =========================
+   SCENE 5
+   ENDING
+========================= */
+
+
+.ending-scene{
+
+
+    background:
+
+    linear-gradient(
+        #ffd6e8,
+        #fff
+    );
+
+}
+
+
+
+.ending-content{
+
+
+    text-align:center;
+
+
+}
+
+
+
+.love-photo{
+
+
+    width:220px;
+
+    height:220px;
+
+
+    object-fit:cover;
+
+
+    border-radius:50%;
+
+
+    border:
+
+    8px solid white;
+
+
+    box-shadow:
+
+    0 15px 40px
+    rgba(0,0,0,.15);
+
+
+}
+
+
+
+.ending-content h1{
+
+
+    margin-top:30px;
+
+
+    color:#d63384;
+
+
+}
+
+
+
+.ending-content p{
+
+
+    margin-top:15px;
+
+    font-size:18px;
+
+
+}
+
+
+
+.hearts{
+
+
+    margin-top:30px;
+
+    font-size:40px;
+
+}

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HAYY SYAA PLEASE READ ME ❤️</title>
+
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/animation.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+
+</head>
+
+
+<body>
+
+
+<!-- ==========================
+        SCENE 1 : FLOWER INTRO
+=========================== -->
+
+
+<section class="scene flower-scene active">
+
+
+    <div class="flower-container">
+
+        <!-- Javascript generate flowers disini -->
+
+    </div>
+
+
+    <div class="intro-content">
+
+
+        <h1>
+            HAYY SYAA PLEASE READ ME 🌸
+        </h1>
+
+
+        <p>
+            I made something for you...
+        </p>
+
+
+        <button id="startBtn">
+
+            Open My Surprise 💌
+
+        </button>
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+<!-- ==========================
+        SCENE 2 : MAIN FLOWER
+=========================== -->
+
+
+<section class="scene focus-scene">
+
+
+    <div class="main-flower">
+
+        🌹
+
+    </div>
+
+
+</section>
+
+
+
+
+
+<!-- ==========================
+        SCENE 3 : ENVELOPE
+=========================== -->
+
+
+<section class="scene envelope-scene">
+
+
+    <div class="envelope">
+
+
+        <div class="flap"></div>
+
+
+        <div class="letter-preview">
+
+            💌
+
+        </div>
+
+
+    </div>
+
+
+    <p>
+        Tap the letter ❤️
+    </p>
+
+
+</section>
+
+
+
+
+
+
+<!-- ==========================
+        SCENE 4 : LOVE LETTER
+=========================== -->
+
+
+<section class="scene letter-scene">
+
+
+    <div class="paper">
+
+
+        <h2>
+            Dear Syaa ❤️
+        </h2>
+
+
+
+        <div class="message">
+
+            <span id="typingText"></span>
+
+            <span class="cursor">
+                |
+            </span>
+
+        </div>
+
+        <button id="nextToRomanceBtn" class="next-btn hidden">Next</button>
+
+    </div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- ==========================
+        SCENE 5 : ROMANCE
+=========================== -->
+
+<section class="scene romance-scene">
+
+    <div class="romance-stage" id="romanceStage">
+
+        <div class="romance-layer" id="romanceLayer">
+
+            <video id="romanceVideo" autoplay muted loop playsinline></video>
+
+            <div class="romance-scroll" id="romanceScroll"></div>
+
+            <div class="romance-photos" id="romancePhotos"></div>
+
+        </div>
+
+        <div class="romance-footer">
+
+            <p>Tap anywhere untuk cinta &amp; kata-kata manis</p>
+            <button id="continueEndingBtn" class="next-btn hidden">Finish &amp; Say Thank You</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================
+        SCENE 5 : ENDING
+=========================== -->
+
+
+<section class="scene ending-scene">
+
+
+    <div class="ending-content">
+
+
+        <img 
+        src="assets/image/photo.jpg"
+        class="love-photo"
+        alt="Love photo">
+
+
+
+        <h1>
+            Thank You For Being Here ❤️
+        </h1>
+
+
+
+        <p>
+            I hope we always have beautiful moments together.
+        </p>
+
+
+
+        <div class="hearts">
+
+
+            ❤️
+            ❤️
+            ❤️
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+
+<!-- MUSIC -->
+
+
+<audio 
+id="bgMusic"
+ loop
+ src="assets/music/Futile%20Devices%20Doveman%20Remix%20_%20Call%20Me%20By%20Your%20Name%20Original%20Motion%20Picture%20Soundtrack.mp3">
+</audio>
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
+ 
+<!-- SHARE / QR MODAL -->
+<div id="shareModal" class="modal hidden" aria-hidden="true">
+    <div class="modal-content">
+        <button class="modal-close" id="shareClose">✕</button>
+        <h3>Share this page</h3>
+        <p>Scan the QR or copy the link to share.</p>
+        <div class="share-row">
+            <input id="shareLinkInput" readonly />
+            <button id="copyLinkBtn" class="copy-btn">Copy</button>
+        </div>
+        <div class="qr-wrap">
+            <img id="qrImage" class="qr-image" alt="QR code" src="" />
+        </div>
+    </div>
+</div>
+
+<!-- FLOATING SHARE BUTTON -->
+<button id="shareBtn" class="share-btn" aria-label="Share">🔗</button>

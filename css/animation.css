@@ -1,0 +1,643 @@
+/* =========================
+   SCENE TRANSITION
+========================= */
+
+
+.scene{
+
+    opacity:0;
+
+    transform:scale(1.05);
+
+    transition:
+
+    opacity 1s ease,
+
+    transform 1s ease;
+
+}
+
+
+.scene.active{
+
+    opacity:1;
+
+    transform:scale(1);
+
+}
+
+
+
+
+
+
+/* =========================
+   FLOWER PARTICLE
+========================= */
+
+
+.flower{
+
+
+    position:absolute;
+
+
+    bottom:-100px;
+
+
+    user-select:none;
+
+
+    pointer-events:none;
+
+
+
+    animation:
+
+    flowerFloat
+
+    linear
+
+    infinite;
+
+
+}
+
+
+
+
+@keyframes flowerFloat{
+
+
+    0%{
+
+
+        transform:
+
+        translateY(0)
+
+        rotate(0deg)
+
+        scale(.8);
+
+
+        opacity:0;
+
+
+    }
+
+
+
+    20%{
+
+
+        opacity:1;
+
+
+    }
+
+
+
+    100%{
+
+
+        transform:
+
+        translateY(-120vh)
+
+        rotate(360deg)
+
+        scale(1.2);
+
+
+        opacity:0;
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+/* =========================
+   INTRO CONTENT
+========================= */
+
+
+
+.intro-content{
+
+
+    animation:
+
+    introShow
+
+    1.5s ease;
+
+
+}
+
+
+
+@keyframes introShow{
+
+
+    from{
+
+
+        opacity:0;
+
+
+        transform:
+
+        translateY(50px);
+
+
+    }
+
+
+
+    to{
+
+
+        opacity:1;
+
+
+        transform:
+
+        translateY(0);
+
+
+    }
+
+
+}
+
+
+
+
+
+
+/* BUTTON EFFECT */
+
+
+
+button{
+
+
+    animation:
+
+    buttonPulse
+
+    2s infinite;
+
+
+}
+
+
+
+
+@keyframes buttonPulse{
+
+
+    0%,100%{
+
+
+        transform:scale(1);
+
+
+    }
+
+
+
+    50%{
+
+
+        transform:scale(1.05);
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+/* =========================
+   MAIN FLOWER ZOOM
+========================= */
+
+
+
+.main-flower{
+
+
+    animation:
+
+    flowerZoom
+
+    3s ease infinite;
+
+
+}
+
+
+
+
+@keyframes flowerZoom{
+
+
+    0%,100%{
+
+
+        transform:
+
+        scale(1);
+
+
+    }
+
+
+
+    50%{
+
+
+        transform:
+
+        scale(1.15);
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+/* =========================
+   ENVELOPE FLOAT
+========================= */
+
+
+.envelope{
+
+
+    animation:
+
+    envelopeFloat
+
+    3s ease infinite;
+
+
+}
+
+
+
+@keyframes envelopeFloat{
+
+
+    0%,100%{
+
+
+        transform:
+
+        translateY(0);
+
+
+    }
+
+
+
+    50%{
+
+
+        transform:
+
+        translateY(-20px);
+
+
+    }
+
+
+
+}
+
+
+
+
+
+/* =========================
+   ENVELOPE SHAKE
+========================= */
+
+
+
+.envelope:hover{
+
+
+    animation:
+
+    shake .5s;
+
+
+}
+
+
+
+
+@keyframes shake{
+
+
+    0%{
+
+        transform:rotate(0);
+
+    }
+
+
+    25%{
+
+        transform:rotate(5deg);
+
+    }
+
+
+    50%{
+
+        transform:rotate(-5deg);
+
+    }
+
+
+    100%{
+
+        transform:rotate(0);
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/* =========================
+   LETTER OPEN
+========================= */
+
+
+.paper{
+
+
+    animation:
+
+    paperReveal
+
+    1.5s ease;
+
+
+}
+
+
+
+
+
+@keyframes paperReveal{
+
+
+    from{
+
+
+        opacity:0;
+
+
+        transform:
+
+
+        rotateX(90deg)
+
+        translateY(100px);
+
+
+    }
+
+
+
+    to{
+
+
+        opacity:1;
+
+
+        transform:
+
+
+        rotateX(0)
+
+        translateY(0);
+
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/* =========================
+   TYPING CURSOR
+========================= */
+
+
+
+.cursor{
+
+
+    animation:
+
+    blink
+
+    .8s infinite;
+
+
+}
+
+
+
+
+@keyframes blink{
+
+
+    50%{
+
+
+        opacity:0;
+
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/* =========================
+   PHOTO ENDING
+========================= */
+
+
+.love-photo{
+
+
+    animation:
+
+    photoShow
+
+    2s ease;
+
+
+}
+
+
+
+
+
+@keyframes photoShow{
+
+
+    from{
+
+
+        opacity:0;
+
+
+        transform:
+
+        scale(.5);
+
+
+    }
+
+
+
+    to{
+
+
+        opacity:1;
+
+
+        transform:
+
+        scale(1);
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+/* =========================
+   FLOATING HEART
+========================= */
+
+
+.heart-particle{
+
+
+    position:absolute;
+
+
+    bottom:-50px;
+
+
+    animation:
+
+    heartUp
+
+    5s linear infinite;
+
+
+}
+
+
+
+
+@keyframes heartUp{
+
+
+    from{
+
+
+        transform:
+
+        translateY(0)
+
+        scale(.5);
+
+
+        opacity:0;
+
+
+    }
+
+
+
+    30%{
+
+
+        opacity:1;
+
+
+    }
+
+
+
+    to{
+
+
+        transform:
+
+        translateY(-120vh)
+
+        scale(1.5);
+
+
+        opacity:0;
+
+
+    }
+
+
+
+}
